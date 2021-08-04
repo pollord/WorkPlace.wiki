@@ -8,7 +8,7 @@
 *  _`rk3399:/ # getprop ro.product.cpu.abi`_
 *  _`arm64-v8a`_
 ### 2.Download the busybox version
-*   link: https://busybox.net/downloads/binaries/1.28.1-defconfig-multiarch/?C=D;O=D
+*   link: _https://busybox.net/downloads/binaries/1.28.1-defconfig-multiarch/?C=D;O=D_
 *   armeabi-v7a： busybox-armv7l
 *   arm64-v8a： busybox-armv8l
 ### 3.install busybox
