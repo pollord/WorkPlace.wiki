@@ -9,7 +9,7 @@ virtual machine -> settings -> NAT mode
 `sudo rm /var/lib/NetworkManager/NetworkManager.state`
 ## 5.restart service
 `sudo service network-manager start`
-(It may take effect at this point)
+(_It may take effect at this point_)
 ## 6.reboot the system
 `reboot`
 ## 7.modify the manager option to display the network icon
