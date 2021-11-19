@@ -1,17 +1,17 @@
-## website
-[secureCRT](https://www.vandyke.com/download/securecrt/download.html)  (_ubuntu20 secureCRT >= 9_)  
+## Website
+[https://www.vandyke.com/download/securecrt/download.html](https://www.vandyke.com/download/securecrt/download.html)       (_ubuntu20 secureCRT >= 9_)  
 ![image](https://raw.githubusercontent.com/wiki/pollord/workplace/images/secureCRT.png)
-## install
+## Install
 `sudo dpkg -i scrt-9.0.2-2496.ubuntu20-64.x86_64.deb`
-## uninstall
+## Uninstall
 `sudo dpkg -P scrt`
-## path
+## Path
 `which SecureCRT ` 
-## permission
-Unable to open serial port /dev/ttyUSB0  
+## Permission
+unable to open serial port /dev/ttyUSB0  
 `ls -l /dev/ttyUSB*`  
 `sudo usermod -a -G dialout newuser ` 
-## config
+## Config
 <img src="https://raw.githubusercontent.com/wiki/pollord/workplace/images/scrt_default.png" width="663">
 
 ***
